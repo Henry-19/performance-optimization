@@ -1,9 +1,6 @@
 ---
 name: performance-optimization
-description: >-
-  Optimizes web Core Web Vitals (LCP, INP, CLS), runtime CPU/memory profiling, and
-  bundle size via evidence-based measurement. Use when diagnosing slow page loads,
-  high INP/LCP/CLS, bloated JS bundles, or runtime bottlenecks.
+description: Optimizes Core Web Vitals (LCP, INP, CLS), CPU/memory profiles, and JS bundles via traces. Use when diagnosing slow loads, lag, or layout shifts.
 license: MIT
 compatibility: Web apps (Next.js, React, Vue, Astro), Chrome DevTools, Lighthouse, Vite/Webpack
 metadata:
